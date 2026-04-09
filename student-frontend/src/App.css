@@ -1,0 +1,161 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+.app-card {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero {
+  background-color: #dbeafe;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 8px 0;
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero-copy {
+  margin: 0;
+  color: #334155;
+}
+
+.status-banner,
+.form-message {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.error-banner {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.panel-heading h2 {
+  margin: 0 0 5px;
+  color: #1e3a8a;
+}
+
+.panel-heading p {
+  margin: 0 0 15px;
+  color: #475569;
+}
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.student-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.student-form input {
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.primary-btn,
+.secondary-btn,
+.danger-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.primary-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.secondary-btn {
+  background-color: #93c5fd;
+  color: #1e3a8a;
+}
+
+.danger-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+.student-table th {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+.action-cell {
+  display: flex;
+  gap: 8px;
+}
+
+.empty-state {
+  padding: 15px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 6px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
